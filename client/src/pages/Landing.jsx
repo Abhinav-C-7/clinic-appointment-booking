@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import Container from "../components/Container";
 import Text from "../components/Text";
+import Doctor from "../assets/doctor-removebg-preview.png";
 import Button from "../components/Button";
 const Landing = () => {
   return (
@@ -21,7 +22,7 @@ Your Wellness, Our Expertise: Set Up Your Appointment Today.</Text>
     <Button variant="primary" className="border border-white">Call Now</Button>
             </Container>
             </Container>
-            <img src="./src/assets/doctor-removebg-preview.png" alt="Doctor"/>
+            <img src={Doctor} alt="Doctor"/>
             </Container>
         </div>
   );

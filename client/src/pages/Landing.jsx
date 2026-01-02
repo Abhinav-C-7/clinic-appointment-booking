@@ -1,0 +1,30 @@
+import Navbar from "../components/Navbar";
+import Container from "../components/Container";
+import Text from "../components/Text";
+import Button from "../components/Button";
+const Landing = () => {
+  return (
+    <div >
+      <Navbar />
+<Container className="bg-blue-700" direction="row" >
+        <Container direction="column" className="w-full p-20 gap-6  bg-blue-700">
+
+        <Text variant="header" className="text-white">Book Your Physiotherapy <br />
+Appointment<br />
+Online</Text>
+
+<Text variant="subheader" className="text-white">A Healthier Tomorrow Starts Today: Schedule Your Appointment! <br/>
+Your Wellness, Our Expertise: Set Up Your Appointment Today.</Text>
+
+<Container direction="row" className="gap-4 mt-4">
+    <Button variant="secondary">Book An Appointment</Button>
+    <Button variant="primary" className="border border-white">Call Now</Button>
+            </Container>
+            </Container>
+            <img src="./public/doctor-removebg-preview.png"/>
+            </Container>
+        </div>
+  );
+};
+
+export default Landing;

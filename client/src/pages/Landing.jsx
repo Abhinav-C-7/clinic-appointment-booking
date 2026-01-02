@@ -21,7 +21,7 @@ Your Wellness, Our Expertise: Set Up Your Appointment Today.</Text>
     <Button variant="primary" className="border border-white">Call Now</Button>
             </Container>
             </Container>
-            <img src="./public/doctor-removebg-preview.png"/>
+            <img src="./src/assets/doctor-removebg-preview.png" alt="Doctor"/>
             </Container>
         </div>
   );

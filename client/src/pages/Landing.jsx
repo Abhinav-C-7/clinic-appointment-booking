@@ -3,11 +3,17 @@ import Container from "../components/Container";
 import Text from "../components/Text";
 import Doctor from "../assets/doctor-removebg-preview.png";
 import Button from "../components/Button";
+
+import { useNavigate } from "react-router-dom";
+
+
 const Landing = () => {
+
+  const navigate = useNavigate();
   return (
-    <div >
+    <div className="" >
       <Navbar />
-<Container className="bg-blue-700" direction="row" >
+<Container className="bg-blue-700 m-4" direction="row"  >
         <Container direction="column" className="w-full p-20 gap-6  bg-blue-700">
 
         <Text variant="header" className="text-white">Book Your Physiotherapy <br />
@@ -18,7 +24,7 @@ Online</Text>
 Your Wellness, Our Expertise: Set Up Your Appointment Today.</Text>
 
 <Container direction="row" className="gap-4 mt-4">
-    <Button variant="secondary">Book An Appointment</Button>
+    <Button onClick={() => navigate("/booking")} variant="secondary">Book An Appointment</Button>
     <Button variant="primary" className="border border-white">Call Now</Button>
             </Container>
             </Container>

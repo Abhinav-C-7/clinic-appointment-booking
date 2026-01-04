@@ -1,6 +1,7 @@
 const Text = (props) => {
 const variants = {
-    header: "text-6xl font-bold",
+    header: "text-6xl font-bold ",
+    secondaryheader: "text-4xl font-semibold ",
     subheader: "text-2xl normal",
     body: "text-base",
     caption: "text-sm text-gray-500"

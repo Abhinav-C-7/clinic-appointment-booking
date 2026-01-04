@@ -6,9 +6,9 @@ const Button = (props) => {
         danger: "w-60 rounded-lg h-16 text-white bg-red-600"
       };
   return (
-    <div className={variants[props.variant]+" flex justify-center items-center "+props.className} >
+    <button onClick={props.onClick} className={variants[props.variant]+" flex justify-center items-center "+props.className} >
       {props.children}
-    </div>
+    </button>
   );
 };
 

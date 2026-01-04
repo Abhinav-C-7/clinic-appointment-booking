@@ -6,10 +6,26 @@ import { LocalizationProvider } from "@mui/x-date-pickers";
 import { AdapterDayjs } from "@mui/x-date-pickers/AdapterDayjs";
 import Text from "./Text.jsx";
 import Button from "@mui/material/Button";
+import { useNavigate } from "react-router-dom";
+
+
 
 const Form = () => {
   const { control, handleSubmit } = useForm();
-  const onSubmit = (data) => console.log(data);
+  const navigate = useNavigate();
+  const onSubmit = (data) => {
+  const formattedData = {
+    ...data,
+    date: data.date.format("YYYY-MM-DD"),
+  };
+
+  
+
+  navigate("/booking/confirmation", {
+    state: formattedData,
+  });
+};
+
   return (
     <div className=" rounded-md gap-6 bg-blue-100 p-30 flex flex-col items-center" >
       <Text variant="secondaryheader">Enter Your Details</Text>
@@ -23,9 +39,10 @@ const Form = () => {
           control={control}
           defaultValue=""
           render={({ field }) => (
-            <TextField
+            <TextField 
               {...field}
               id="outlined-basic"
+             
               sx={{ width: 400 }}
               label="Name"
               variant="outlined"

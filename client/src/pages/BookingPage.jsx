@@ -8,7 +8,7 @@ const BookingPage = () => {
     <div>
       <Navbar />
       <Container direction="row" className="w-full min-h-screen bg-blue-700">
-        <LeftPanel className="w-1/4 bg-blue-800"/>
+        <LeftPanel className="w-1/4 bg-blue-800 flex flex-row items-start  justify-center" />
         <RightPanel className="w-3/4 flex justify-center items-center p-12">
 
         </RightPanel>
